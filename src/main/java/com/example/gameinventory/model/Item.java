@@ -71,4 +71,24 @@ public class Item {
 
     public int getSellPrice() { return sellPrice; }
     public void setSellPrice(int sellPrice) { this.sellPrice = sellPrice; }
+
+    @Override
+    public String toString() {
+        return "Item{" +
+                "name='" + name + '\'' +
+                ", description='" + description + '\'' +
+                ", type='" + type + '\'' +
+                ", rarity='" + rarity + '\'' +
+                ", damage=" + damage +
+                ", defense=" + defense +
+                ", attackSpeed=" + attackSpeed +
+                ", healAmount=" + healAmount +
+                ", buyPrice=" + buyPrice +
+                ", sellPrice=" + sellPrice +
+                ", icon='" + icon + '\'' +
+                ", isOwned=" + isOwned +
+                ", isEquipped=" + isEquipped +
+                '}';
+    }
+
 }
